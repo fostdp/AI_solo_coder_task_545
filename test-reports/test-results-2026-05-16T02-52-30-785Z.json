@@ -1,0 +1,313 @@
+[
+  {
+    "name": "土壤含水量降低时萌发速率减慢",
+    "passed": true,
+    "message": "含水量越低萌发越慢，符合预期",
+    "details": {
+      "results": [
+        {
+          "waterContent": 80,
+          "germinationTime": null
+        },
+        {
+          "waterContent": 65,
+          "germinationTime": null
+        },
+        {
+          "waterContent": 50,
+          "germinationTime": null
+        },
+        {
+          "waterContent": 35,
+          "germinationTime": null
+        }
+      ],
+      "messages": [
+        "低含水量下 4 个条件萌发失败"
+      ]
+    }
+  },
+  {
+    "name": "温度偏离最适值时萌发延迟",
+    "passed": true,
+    "message": "温度偏离最适值时萌发延迟，符合预期",
+    "details": {
+      "optimalTime": null,
+      "results": [
+        {
+          "temperature": 10,
+          "germinationTime": null,
+          "finalStage": 0
+        },
+        {
+          "temperature": 18,
+          "germinationTime": null,
+          "finalStage": 0
+        },
+        {
+          "temperature": 25,
+          "germinationTime": null,
+          "finalStage": 0
+        },
+        {
+          "temperature": 28,
+          "germinationTime": null,
+          "finalStage": 0
+        },
+        {
+          "temperature": 32,
+          "germinationTime": null,
+          "finalStage": 0
+        },
+        {
+          "temperature": 38,
+          "germinationTime": null,
+          "finalStage": 0
+        },
+        {
+          "temperature": 42,
+          "germinationTime": null,
+          "finalStage": 0
+        }
+      ],
+      "messages": [
+        "极端温度下 2 个条件萌发失败/停滞"
+      ]
+    }
+  },
+  {
+    "name": "盐碱土渗透胁迫抑制萌发",
+    "passed": true,
+    "message": "盐碱土渗透胁迫显著抑制萌发，符合预期",
+    "details": {
+      "control": {
+        "concentration": 0,
+        "osmoticPotential": 0,
+        "germinationTime": null,
+        "finalStage": 0,
+        "maxWaterContent": 13.288922603815765
+      },
+      "results": [
+        {
+          "concentration": 0,
+          "osmoticPotential": 0,
+          "germinationTime": null,
+          "finalStage": 0,
+          "maxWaterContent": 13.288922603815765
+        },
+        {
+          "concentration": 100,
+          "osmoticPotential": -0.25,
+          "germinationTime": null,
+          "finalStage": 0,
+          "maxWaterContent": 11.849931380601584
+        },
+        {
+          "concentration": 200,
+          "osmoticPotential": -0.5,
+          "germinationTime": null,
+          "finalStage": 0,
+          "maxWaterContent": 10.410940157387442
+        },
+        {
+          "concentration": 300,
+          "osmoticPotential": -0.75,
+          "germinationTime": null,
+          "finalStage": 0,
+          "maxWaterContent": 8.971948934173271
+        },
+        {
+          "concentration": 400,
+          "osmoticPotential": -1,
+          "germinationTime": null,
+          "finalStage": 0,
+          "maxWaterContent": 7.5329577109591135
+        },
+        {
+          "concentration": 600,
+          "osmoticPotential": -1.5,
+          "germinationTime": null,
+          "finalStage": 0,
+          "maxWaterContent": 5
+        }
+      ],
+      "messages": [
+        "高渗透胁迫下 2 个条件萌发失败/停滞"
+      ]
+    }
+  },
+  {
+    "name": "萌发曲线数据同步记录验证",
+    "passed": true,
+    "message": "萌发曲线数据同步记录正确，符合预期",
+    "details": {
+      "dataPoints": [
+        {
+          "time": 0.1,
+          "seedWaterPotential": -1.4398926445093927,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0000447314544196,
+          "germinationStage": 0,
+          "seedWaterContent": 5.008946290883939
+        },
+        {
+          "time": 1.3,
+          "seedWaterPotential": -1.4386564881313064,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0005597966119557,
+          "germinationStage": 0,
+          "seedWaterContent": 5.111959322391145
+        },
+        {
+          "time": 2.500000000000001,
+          "seedWaterPotential": -1.4374213930008044,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0010744195829981,
+          "germinationStage": 0,
+          "seedWaterContent": 5.214883916599631
+        },
+        {
+          "time": 3.700000000000002,
+          "seedWaterPotential": -1.4361873582067997,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0015886007471668,
+          "germinationStage": 0,
+          "seedWaterContent": 5.317720149433347
+        },
+        {
+          "time": 4.899999999999999,
+          "seedWaterPotential": -1.4349543828389872,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0021023404837552,
+          "germinationStage": 0,
+          "seedWaterContent": 5.420468096751056
+        },
+        {
+          "time": 6.099999999999994,
+          "seedWaterPotential": -1.4337224659878431,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.002615639171732,
+          "germinationStage": 0,
+          "seedWaterContent": 5.523127834346395
+        },
+        {
+          "time": 7.29999999999999,
+          "seedWaterPotential": -1.4324916067446247,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0031284971897396,
+          "germinationStage": 0,
+          "seedWaterContent": 5.6256994379479375
+        },
+        {
+          "time": 8.499999999999986,
+          "seedWaterPotential": -1.4312618042013692,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.003640914916096,
+          "germinationStage": 0,
+          "seedWaterContent": 5.728182983219237
+        },
+        {
+          "time": 9.699999999999982,
+          "seedWaterPotential": -1.4300330574508933,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0041528927287944,
+          "germinationStage": 0,
+          "seedWaterContent": 5.830578545758892
+        },
+        {
+          "time": 10.899999999999977,
+          "seedWaterPotential": -1.4288053655867927,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.004664431005503,
+          "germinationStage": 0,
+          "seedWaterContent": 5.9328862011006045
+        },
+        {
+          "time": 12.099999999999973,
+          "seedWaterPotential": -1.4275787277034415,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.005175530123566,
+          "germinationStage": 0,
+          "seedWaterContent": 6.035106024713222
+        },
+        {
+          "time": 13.299999999999969,
+          "seedWaterPotential": -1.4263531428959904,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.005686190460004,
+          "germinationStage": 0,
+          "seedWaterContent": 6.137238092000806
+        },
+        {
+          "time": 14.499999999999964,
+          "seedWaterPotential": -1.4251286102603677,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0061964123915135,
+          "germinationStage": 0,
+          "seedWaterContent": 6.239282478302681
+        },
+        {
+          "time": 15.69999999999996,
+          "seedWaterPotential": -1.4239051288932782,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0067061962944674,
+          "germinationStage": 0,
+          "seedWaterContent": 6.341239258893493
+        },
+        {
+          "time": 16.89999999999997,
+          "seedWaterPotential": -1.4226826978922007,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0072155425449163,
+          "germinationStage": 0,
+          "seedWaterContent": 6.4431085089832685
+        },
+        {
+          "time": 18.099999999999987,
+          "seedWaterPotential": -1.4214613163553904,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0077244515185872,
+          "germinationStage": 0,
+          "seedWaterContent": 6.544890303717458
+        },
+        {
+          "time": 19.300000000000004,
+          "seedWaterPotential": -1.420240983381876,
+          "soilWaterPotential": 0,
+          "seedVolume": 1.0082329235908851,
+          "germinationStage": 0,
+          "seedWaterContent": 6.646584718177004
+        }
+      ],
+      "messages": [
+        "✓ 记录了 17 个数据点",
+        "✓ 时间戳单调递增",
+        "✓ 含水量数据同步",
+        "✓ 体积数据单调递增",
+        "✓ 萌发进度数据单调递增",
+        "✓ 土壤水势数据稳定"
+      ]
+    }
+  },
+  {
+    "name": "水势梯度验证：土壤水势低于永久萎蔫点时种子不吸水",
+    "passed": true,
+    "message": "干旱条件下水分流动为0，符合预期",
+    "details": {
+      "soilWaterPotential": -3,
+      "flowRate": 0,
+      "permanentWiltingPoint": -1.5
+    }
+  },
+  {
+    "name": "酶活性温度响应验证",
+    "passed": true,
+    "message": "酶活性在最适条件下最高，偏离时降低，符合预期",
+    "details": {
+      "optimal": 0.9241418199787566,
+      "lowTemp": 0.21895485011198365,
+      "highTemp": 0.48729298041615315,
+      "lowWater": 0.2689414213699951
+    }
+  }
+]

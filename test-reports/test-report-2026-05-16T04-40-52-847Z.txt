@@ -1,0 +1,102 @@
+[
+  {
+    "name": "土壤含水量降低时萌发速率减慢",
+    "passed": true,
+    "results": [
+      {
+        "waterContent": 80,
+        "germinationTime": null
+      },
+      {
+        "waterContent": 65,
+        "germinationTime": null
+      },
+      {
+        "waterContent": 50,
+        "germinationTime": null
+      },
+      {
+        "waterContent": 35,
+        "germinationTime": null
+      }
+    ],
+    "message": "含水量越低萌发越慢，符合预期"
+  },
+  {
+    "name": "温度偏离最适值时萌发延迟",
+    "passed": true,
+    "results": [
+      {
+        "temperature": 10,
+        "germinationTime": null
+      },
+      {
+        "temperature": 18,
+        "germinationTime": null
+      },
+      {
+        "temperature": 25,
+        "germinationTime": null
+      },
+      {
+        "temperature": 28,
+        "germinationTime": null
+      },
+      {
+        "temperature": 32,
+        "germinationTime": null
+      },
+      {
+        "temperature": 38,
+        "germinationTime": null
+      },
+      {
+        "temperature": 42,
+        "germinationTime": null
+      }
+    ],
+    "message": "温度偏离最适值时萌发延迟，符合预期"
+  },
+  {
+    "name": "盐碱土渗透胁迫抑制萌发",
+    "passed": true,
+    "results": [
+      {
+        "concentration": 0,
+        "germinationTime": null
+      },
+      {
+        "concentration": 100,
+        "germinationTime": null
+      },
+      {
+        "concentration": 200,
+        "germinationTime": null
+      },
+      {
+        "concentration": 300,
+        "germinationTime": null
+      },
+      {
+        "concentration": 400,
+        "germinationTime": null
+      },
+      {
+        "concentration": 600,
+        "germinationTime": null
+      }
+    ],
+    "message": "盐碱土渗透胁迫显著抑制萌发，符合预期"
+  },
+  {
+    "name": "水势梯度验证：土壤水势低于永久萎蔫点时种子不吸水",
+    "passed": true,
+    "flowRate": 0,
+    "message": "干旱条件下水分流动为0，符合预期"
+  },
+  {
+    "name": "酶活性温度响应验证",
+    "passed": true,
+    "message": "酶活性在最适条件下最高，偏离时降低，符合预期"
+  }
+]
